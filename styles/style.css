@@ -1,0 +1,240 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 10px;
+}
+
+ul {
+   list-style-type: none;
+}
+
+.text-blue {
+    color: #7289da;
+    font-size: 2rem;
+}
+
+.text-white {
+    color: white;
+    font-size: 2rem;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+header {
+    background-color: #255ee9;
+}
+
+.padding {
+    padding: 40px 0;
+}
+
+.header-background {
+    padding: 20px 0 0 0;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 80%;
+    margin: 0 auto;
+}
+
+.logo {
+    width: 150px;
+}
+    
+.link-container {
+    display: flex;
+    font-size: 2rem;
+    gap: 5rem;
+}
+
+.accedi {
+    color: black;
+    background-color: white;
+    border: 2px;
+    clip-path: inset(0 round 50px);
+    font-size: 2rem;
+    border-radius: 10%;
+    padding: 1rem;
+}
+
+.section1-background {
+    background-image: url(../img/jumbo.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    height: 70vh;
+}
+
+.section1-container {
+    width: 100%;
+    margin: 0 auto;
+    
+}
+
+.title1-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.section1-title {
+    color: white;
+    font-size: 7rem;
+    padding-top: 30rem;
+}
+
+.text-container {
+    width: 80%;
+    margin: 0 auto;
+    display: flex;
+    padding-top: 5rem;
+    justify-content: center; 
+    align-items: center;
+    
+}
+
+.section1-text {
+    color: white;
+    font-size: 3rem;
+    text-align: center;
+}
+
+.a-container {
+    display: flex;
+    margin: 0 auto;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    padding-top: 2rem;
+}
+
+.mac {
+    color: black;
+    background-color: white;
+    border: 20px 0 20px 0;
+    clip-path: inset(0 round 50px);
+    font-size: 2rem;
+    border-radius: 10%;
+    padding: 2rem;
+}
+
+.mac-background {
+    background-color: #7289da;
+}
+
+.mac-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.browser {
+    color: white;
+    background-color: #23272a;
+    border: 20px 0 20px 0;
+    clip-path: inset(0 round 50px);
+    font-size: 2rem;
+    border-radius: 10%;
+    padding: 2rem;
+}
+
+.section {
+    width: 100%;
+}
+
+.section-container {
+    display: flex;
+    margin: 0 auto;
+    justify-content: center;
+}
+
+.discord-image-container {
+   width: 40%; 
+}
+
+.discord-frog {
+    max-width: 100%;
+}
+
+.title-text-container {
+    gap: 5rem;
+    width: 40%;
+}
+
+.title {
+    font-size: 7rem;
+    margin: 20px 0;
+}
+
+.text {
+    font-size: 3rem;
+}
+
+.wave {
+    background-image:
+    linear-gradient(rgba(246, 246, 246, 0.8), rgba(246, 246, 246, 0.8)),
+    url("../img/wave.svg");
+  background-color: white;
+}
+
+.big-section {
+    display: flex;
+    flex-direction: column;
+    margin: 0 auto;
+    width: 100%;
+    background-image:
+    linear-gradient(rgba(246, 246, 246, 0.8), rgba(246, 246, 246, 0.8)),
+    url("../img/wave.svg");
+    
+}
+
+.column {
+    display: flex;
+    flex-direction: column;
+}
+
+.background-stars {
+    background-image: url(../img/stars.svg);
+    background-repeat: no-repeat;
+}
+
+footer {
+    background-color: #23272a;
+}
+
+.footer-container {
+    display: flex;
+    width: 80%;
+    margin: 0 auto;
+    justify-content: space-between;
+    padding-top: 40px;
+    padding-bottom: 20px;
+}
+
+.width-33 {
+    width: 33.3%;
+}
+
+.width-16 {
+    width: 16.6%;
+}
+
+.footer-container2 {
+    display: flex;
+    justify-content: space-between;
+    margin: 0 auto;
+    width: 80%;
+    border-top: 2px solid #7289da;
+    padding-bottom: 40px;
+    padding-top: 20px;
+}
